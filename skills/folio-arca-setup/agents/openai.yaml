@@ -1,0 +1,4 @@
+interface:
+  display_name: "Configurar ARCA con Folio"
+  short_description: "Asistencia para delegar ARCA y configurar Folio"
+  default_prompt: "Usá $folio-arca-setup para ayudarme a configurar ARCA con Folio usando el navegador disponible."
